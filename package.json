@@ -35,9 +35,9 @@
     "eslint": "^10.15.0",
     "jest": "^30.5.2",
     "prettier": "^3.10.1",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "typescript-7": "npm:typescript@^7.0.2",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "overrides": {
     "@babel/core": "^7.29.2",
